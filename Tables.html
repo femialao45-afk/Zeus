@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: pink;
+            background-image: linear-gradient(rgb(243, 237, 237),rgb(197, 184, 245));
+            padding-left: 30px;
+            margin-top: 30px;
+            margin-left: 30px;
+            font-size: 25px;
+        
+        }
+        .form-grid{
+            padding: 50px;
+            margin-bottom: 50px;
+            color: brown;
+            text-align: center;
+                                   
+        }
+        h1{
+            font-family:'Times New Roman', Times, serif;
+            text-align: center;
+                    
+        }
+        </style>
+</head>
+<body>
+    <h1>INEC REGISTRATION FORM</h1>
+    <form>
+        <div class="form-grid">
+        <label for="Title">Title</label>
+        <input type="text" id="Title" name="Title" required>.
+        <label for="Fname">Firstname</label>    
+        <input type="text" id="Fname" name="Fname" required>.  
+        <label for="Mname">Middlename</label> 
+        <input type="text" id="Mname" name="Mname">.
+        <label for="Sname">Surname</label> 
+        <input type="text" id="Sname" name="Sname" required>.<br>
+        <label for="Gender">Gender</label>
+        <select id="Gender" name="Gender">
+            <option value="">Select Your Gender</option>
+            <option value="">Female</option>
+            <option value="">Male</option>
+            <option value="">Others</option>
+        </select>.
+        <label for="Date of birth">DOB</label>
+        <input type="datetime" id="DOB" name="DOB" required>.
+        <label for="email">Email</label>
+        <input type="email" id="Email" name="email" required>.
+        <label for="Address">Address</label>
+        <textarea name="Address" id="" rows="10"  cols="30"></textarea>.<br>
+        <label for="Local Govt Area">LGA</label>
+        <input type="text" id="LGA" name="LGA" required>.
+        <label for="City">City</label>
+        <input type="text" id="City" name="City" required>.
+        <label for="State of Origin">State of Origin</label>
+        <input type="text" id="State of Origin" name="State of Origin" required>.
+        <label for="Local Govt Area">LGA of Origin</label>
+        <input type="text" id="LGA of Origin" name="LGA of Origin">.<br>
+        <label for="Place of Birth">Place of Birth</label>
+        <input type="text" id="Place of Birth" name="Place of Birth">.
+        <label for="Marital Status">Marital Status</label>
+        <input type="checkbox" id="Status" name="Status" value="Married">
+        <label for="Status">Married</label>
+        <input type="checkbox" id="Status" name="Status" value="Single">
+        <label for="Status">Single</label>
+        <input type="checkbox" id="Status" name="Status" value="Divorced">
+        <label for="Status">Divorced</label> 
+        <input type="checkbox" id="Status" name="Status" value="Widowed">
+        <label for="Status">Widowed</label>.<br>
+        <label for="Phone No">Phone No</label> 
+        <input type="tel" id="Phone No" required>.   
+        <label for="Employment Status">Employment Status</label>
+        <input type="radio" id="Employment Status" value="Employed">
+        <label for="Employment Status">Employed</label>
+        <input type="radio" id="Employment Status" value="Self-Employed">
+        <label for="Employment Status">Self-Employed</label>
+        <input type="radio" id="Employment Status" value="Trader">
+        <label for="Employment Status">Trader</label>.<br>
+        <label for="">Religion</label>
+        <select id="Religion" name="Religion">
+            <option value="">Select your Religion</option>
+            <option value="">Christianity</option>
+            <option value="">Islam</option>
+            <option value="">Traditional</option>
+            <option value="">None</option>.
+        </select>
+       <label for="Polling Unit">Polling Unit</label>
+       <input type="text" id="Polling Unit" name="Polling unit" required>.
+       <label for="Nationality">Nationality</label>
+       <input type="text" id="Nationality" name="Nationality" required>.
+       <label for="NIN">NIN</label>
+       <input type="tel" id="NIN" name="NIN" required>.
+        </div>
+    </form>
+</body>
+</html> 
